@@ -89,6 +89,16 @@ Available `command` values are `care`, `diagnose`, `identify`, and `light-meter`
 - [GreenLens Pro website](https://greenlenspro.com)
 - [Download the iOS app](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
 
+## Explore GreenLens
+
+Find the right GreenLens experience in your language:
+
+| Language | Identify plants | Plant care | Diagnose plant diseases |
+| --- | --- | --- | --- |
+| Deutsch | [Pflanzen erkennen](https://greenlenspro.com/pflanzen-erkennen-app) | [Pflanzenpflege-App](https://greenlenspro.com/pflanzen-pflege-app) | [Pflanzenkrankheiten erkennen](https://greenlenspro.com/pflanzen-krankheiten-erkennen) |
+| English | [Plant identifier app](https://greenlenspro.com/plant-identifier-app) | [Plant care app](https://greenlenspro.com/plant-care-app) | [Plant disease identifier](https://greenlenspro.com/plant-disease-identifier) |
+| Español | [Identificador de plantas](https://greenlenspro.com/es/identificador-de-plantas) | [App para cuidar plantas](https://greenlenspro.com/es/app-para-cuidar-plantas) | [Diagnosticar enfermedades de plantas](https://greenlenspro.com/es/diagnosticar-enfermedades-plantas) |
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

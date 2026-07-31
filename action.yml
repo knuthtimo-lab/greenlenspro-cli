@@ -1,0 +1,25 @@
+name: 'GreenLens AI Plant Diagnosis & Care Action'
+description: 'Automated houseplant disease diagnosis, care guide lookup, and plant identification powered by GreenLens Pro.'
+author: 'GreenLens Pro Team (https://greenlenspro.com)'
+
+branding:
+  icon: 'package'
+  color: 'green'
+
+inputs:
+  command:
+    description: 'CLI command to execute (care, diagnose, identify, light-meter)'
+    required: false
+    default: 'care'
+  query:
+    description: 'Plant name, symptom, or image path'
+    required: false
+    default: 'Monstera'
+
+outputs:
+  result:
+    description: 'Output response from GreenLens Engine'
+
+runs:
+  using: 'node20'
+  main: 'bin/cli.js'

@@ -4,10 +4,8 @@
   "description": "Official CLI & SDK for GreenLens Pro: AI plant identification, disease diagnosis, light meter, and indoor houseplant care guides.",
   "main": "src/index.js",
   "bin": {
-    "greenlens": "./bin/cli.js",
-    "greenlens-cli": "./bin/cli.js",
-    "greenlenspro": "./bin/cli.js",
-    "greenlenspro-cli": "./bin/cli.js"
+    "greenlens": "bin/cli.js",
+    "greenlenspro": "bin/cli.js"
   },
   "homepage": "https://greenlenspro.com",
   "repository": {

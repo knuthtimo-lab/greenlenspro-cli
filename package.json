@@ -1,0 +1,34 @@
+{
+  "name": "greenlens-cli",
+  "version": "1.0.0",
+  "description": "Official CLI & SDK for GreenLens Pro: AI plant identification, disease diagnosis, light meter, and indoor houseplant care guides.",
+  "main": "src/index.js",
+  "bin": {
+    "greenlens": "./bin/cli.js",
+    "greenlens-cli": "./bin/cli.js"
+  },
+  "homepage": "https://greenlenspro.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/greenlenspro/greenlens-cli.git"
+  },
+  "bugs": {
+    "url": "https://greenlenspro.com"
+  },
+  "keywords": [
+    "plant-care",
+    "plant-identification",
+    "plant-disease-diagnosis",
+    "houseplants",
+    "ai-plant-diagnosis",
+    "greenlens",
+    "greenlens-pro",
+    "light-meter",
+    "pflanzen-pflege"
+  ],
+  "author": "GreenLens Pro Team <support@greenlenspro.com> (https://greenlenspro.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

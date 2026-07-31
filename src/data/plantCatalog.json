@@ -1,0 +1,779 @@
+{
+  "plants": [
+    {
+      "id": "monstera-deliciosa",
+      "name": "Monstera Deliciosa",
+      "commonNames": ["Swiss Cheese Plant", "Fenestrated Leaf Fig", "Monstera"],
+      "scientificName": "Monstera deliciosa",
+      "light": "Bright indirect light (1000 - 2500 Lux / 100 - 250 FC)",
+      "watering": "Every 1-2 weeks; allow top 50% of soil to dry out between waterings.",
+      "humidity": "60% - 80% (Medium to High)",
+      "toxicity": "Toxic to cats and dogs (calcium oxalate crystals)",
+      "commonIssues": [
+        {
+          "symptom": "yellow leaves",
+          "cause": "Overwatering, root suffocation, or lack of nitrogen",
+          "solution": "Check soil moisture. Reduce watering frequency and ensure pot has drainage holes."
+        }
+      ]
+    },
+    {
+      "id": "zz-plant",
+      "name": "ZZ Plant (Glücksfeder)",
+      "commonNames": ["ZZ Plant", "ZZ Pflanze", "Glücksfeder", "Zamioculcas", "Zanzibar Gem"],
+      "scientificName": "Zamioculcas zamiifolia",
+      "light": "Low to bright indirect light (300 - 2000 Lux)",
+      "watering": "Every 3-4 weeks; rhizomes store water, extremely drought-tolerant.",
+      "humidity": "40% - 50% (Adapts well to dry indoor air)",
+      "toxicity": "Toxic if ingested by pets",
+      "commonIssues": [
+        {
+          "symptom": "yellowing stems",
+          "cause": "Overwatering leading to tuber rot",
+          "solution": "Allow soil to dry out completely. Cut back watering significantly."
+        }
+      ]
+    },
+    {
+      "id": "ficus-lyrata",
+      "name": "Fiddle Leaf Fig (Geigenfeige)",
+      "commonNames": ["Ficus Lyrata", "Geigenfeige", "Banjo Fig"],
+      "scientificName": "Ficus lyrata",
+      "light": "Very bright indirect light (2000 - 4000 Lux)",
+      "watering": "Every 7-10 days; water thoroughly when top 2 inches dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to pets if ingested",
+      "commonIssues": [
+        {
+          "symptom": "dark brown spots",
+          "cause": "Root rot from soggy soil or fungal leaf spot",
+          "solution": "Trim affected leaves, allow soil to dry completely, repot with well-draining soil."
+        }
+      ]
+    },
+    {
+      "id": "epipremnum-aureum",
+      "name": "Pothos (Efeutute)",
+      "commonNames": ["Golden Pothos", "Efeutute", "Devil's Ivy"],
+      "scientificName": "Epipremnum aureum",
+      "light": "Low to bright indirect light (500 - 1500 Lux)",
+      "watering": "Every 1-2 weeks; very forgiving of underwatering.",
+      "humidity": "40% - 60%",
+      "toxicity": "Mildly toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "yellowing leaves",
+          "cause": "Overwatering or root rot",
+          "solution": "Let soil dry out completely. Propagate healthy vine cuttings in fresh water."
+        }
+      ]
+    },
+    {
+      "id": "sansevieria-trifasciata",
+      "name": "Snake Plant (Bogenhanf)",
+      "commonNames": ["Snake Plant", "Bogenhanf", "Mother-in-Law's Tongue", "Sansevieria"],
+      "scientificName": "Dracaena trifasciata",
+      "light": "Low light to direct sun (300 - 3000 Lux)",
+      "watering": "Every 3-4 weeks; allow soil to dry completely between waterings.",
+      "humidity": "30% - 50%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "mushy leaves",
+          "cause": "Overwatering leading to base rot",
+          "solution": "Cut off mushy leaves at base and stop watering for 4 weeks."
+        }
+      ]
+    },
+    {
+      "id": "spathiphyllum",
+      "name": "Peace Lily (Einblatt)",
+      "commonNames": ["Peace Lily", "Einblatt", "Spath"],
+      "scientificName": "Spathiphyllum wallisii",
+      "light": "Medium indirect light (800 - 1500 Lux)",
+      "watering": "Every 5-7 days; loves moist soil but not waterlogged.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "drooping",
+          "cause": "Underwatering",
+          "solution": "Water deeply. Plant will perk up within 2-4 hours."
+        }
+      ]
+    },
+    {
+      "id": "pilea-peperomioides",
+      "name": "Chinese Money Plant (Ufopflanze)",
+      "commonNames": ["Pilea", "Ufopflanze", "Chinese Money Plant", "Pancake Plant"],
+      "scientificName": "Pilea peperomioides",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; let top soil dry out between waterings.",
+      "humidity": "40% - 60%",
+      "toxicity": "Non-toxic to cats & dogs (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "curling leaves",
+          "cause": "Temperature stress or incorrect lighting",
+          "solution": "Move to a stable bright location without direct midday sun."
+        }
+      ]
+    },
+    {
+      "id": "calathea-orbifolia",
+      "name": "Calathea (Korbmarante)",
+      "commonNames": ["Calathea", "Korbmarante", "Prayer Plant"],
+      "scientificName": "Goeppertia orbifolia",
+      "light": "Medium indirect shaded light (800 - 1800 Lux)",
+      "watering": "Every 5-7 days; keep soil consistently moist using distilled water.",
+      "humidity": "65% - 85% (High humidity requirement)",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "brown crispy edges",
+          "cause": "Tap water minerals or low room humidity",
+          "solution": "Use rainwater or distilled water and place near a humidifier."
+        }
+      ]
+    },
+    {
+      "id": "ficus-elastica",
+      "name": "Rubber Tree (Gummibaum)",
+      "commonNames": ["Rubber Plant", "Gummibaum", "Ficus Elastica"],
+      "scientificName": "Ficus elastica",
+      "light": "Bright indirect to direct light (1500 - 3500 Lux)",
+      "watering": "Every 1-2 weeks; water when top 2 inches dry.",
+      "humidity": "40% - 60%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "falling lower leaves",
+          "cause": "Underwatering or sudden move",
+          "solution": "Keep in a bright location and maintain regular watering."
+        }
+      ]
+    },
+    {
+      "id": "aloe-vera",
+      "name": "Aloe Vera",
+      "commonNames": ["Aloe Vera", "Echte Aloe"],
+      "scientificName": "Aloe barbadensis miller",
+      "light": "Bright direct sunlight (2000 - 5000 Lux)",
+      "watering": "Every 3 weeks; soak thoroughly then let soil dry 100%.",
+      "humidity": "30% - 40% (Low humidity)",
+      "toxicity": "Toxic to pets if chewed",
+      "commonIssues": [
+        {
+          "symptom": "brown thin gel leaves",
+          "cause": "Underwatering or extreme sun scorch",
+          "solution": "Water deeply and move slightly back from harsh south-facing glass."
+        }
+      ]
+    },
+    {
+      "id": "chlorophytum-comosum",
+      "name": "Spider Plant (Grünlilie)",
+      "commonNames": ["Spider Plant", "Grünlilie", "Ribbon Plant"],
+      "scientificName": "Chlorophytum comosum",
+      "light": "Medium to bright indirect light (1000 - 2500 Lux)",
+      "watering": "Every 1 week; water when top inch is dry.",
+      "humidity": "40% - 70%",
+      "toxicity": "Non-toxic (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "brown tips",
+          "cause": "Fluoride in tap water or dry air",
+          "solution": "Flush with rainwater or distilled water."
+        }
+      ]
+    },
+    {
+      "id": "phalaenopsis-orchid",
+      "name": "Moth Orchid (Orchidee)",
+      "commonNames": ["Orchid", "Orchidee", "Moth Orchid"],
+      "scientificName": "Phalaenopsis",
+      "light": "Bright filtered light (1000 - 2000 Lux)",
+      "watering": "Every 7-10 days; soak bark substrate for 15 mins.",
+      "humidity": "50% - 70%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "wrinkled leathery leaves",
+          "cause": "Dehydration or rotted roots",
+          "solution": "Inspect roots; healthy roots are silvery-green, rotted roots are brown hollow threads."
+        }
+      ]
+    },
+    {
+      "id": "crassula-ovata",
+      "name": "Jade Plant (Pfennigbaum / Geldbaum)",
+      "commonNames": ["Jade Plant", "Pfennigbaum", "Geldbaum", "Money Tree"],
+      "scientificName": "Crassula ovata",
+      "light": "Bright direct sunlight (2500 - 5000 Lux)",
+      "watering": "Every 2-3 weeks; allow soil to dry completely.",
+      "humidity": "30% - 50%",
+      "toxicity": "Toxic to dogs and cats",
+      "commonIssues": [
+        {
+          "symptom": "shriveled leaves",
+          "cause": "Underwatering succulent reserves",
+          "solution": "Give a thorough watering until excess drains out."
+        }
+      ]
+    },
+    {
+      "id": "philodendron-hederaceum",
+      "name": "Heartleaf Philodendron (Kletterphilodendron)",
+      "commonNames": ["Heartleaf Philodendron", "Kletterphilodendron", "Sweetheart Vine"],
+      "scientificName": "Philodendron hederaceum",
+      "light": "Medium to bright indirect light (800 - 2000 Lux)",
+      "watering": "Every 1-2 weeks; water when top half dries.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "small pale leaves",
+          "cause": "Lack of adequate light",
+          "solution": "Move closer to a bright window."
+        }
+      ]
+    },
+    {
+      "id": "monstera-adansonii",
+      "name": "Monstera Adansonii (Monkey Mask)",
+      "commonNames": ["Monstera Adansonii", "Monkey Mask", "Swiss Cheese Vine"],
+      "scientificName": "Monstera adansonii",
+      "light": "Bright indirect light (1200 - 2500 Lux)",
+      "watering": "Every 1 week; keep slightly moist but not soggy.",
+      "humidity": "60% - 80%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "yellowing leaves with holes",
+          "cause": "Overwatering or nutrient burn",
+          "solution": "Flush soil with clean water and check drainage."
+        }
+      ]
+    },
+    {
+      "id": "strelitzia-nicolai",
+      "name": "Bird of Paradise (Paradiesvogelblume)",
+      "commonNames": ["Bird of Paradise", "Paradiesvogelblume", "Strelitzia"],
+      "scientificName": "Strelitzia nicolai",
+      "light": "Bright direct sunlight (3000 - 6000 Lux)",
+      "watering": "Every 1 week in spring/summer; top soil dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Mildly toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "leaf splitting",
+          "cause": "Natural adaptation to wind; normal for mature leaves",
+          "solution": "Maintain high humidity to reduce friction tearing."
+        }
+      ]
+    },
+    {
+      "id": "tradescantia-zebrina",
+      "name": "Tradescantia Zebrina (Dreimasterblume)",
+      "commonNames": ["Tradescantia", "Dreimasterblume", "Wandering Dude", "Inchplant"],
+      "scientificName": "Tradescantia zebrina",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; water when top inch is dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Can cause skin irritation in pets",
+      "commonIssues": [
+        {
+          "symptom": "fading purple color",
+          "cause": "Insufficient light",
+          "solution": "Provide brighter indirect sunlight to boost purple pigments."
+        }
+      ]
+    },
+    {
+      "id": "syngonium-podophyllum",
+      "name": "Arrowhead Plant (Purpurtüte)",
+      "commonNames": ["Arrowhead Plant", "Purpurtüte", "Syngonium"],
+      "scientificName": "Syngonium podophyllum",
+      "light": "Medium to bright indirect light (800 - 2000 Lux)",
+      "watering": "Every 1-2 weeks; keep top soil moist.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "dry leaf tips",
+          "cause": "Low air humidity",
+          "solution": "Mist leaves or place on a pebble tray."
+        }
+      ]
+    },
+    {
+      "id": "peperomia-obtusifolia",
+      "name": "Baby Rubber Plant (Zwergpfeffer)",
+      "commonNames": ["Peperomia", "Zwergpfeffer", "Baby Rubber Plant"],
+      "scientificName": "Peperomia obtusifolia",
+      "light": "Medium to bright indirect light (1000 - 2500 Lux)",
+      "watering": "Every 1-2 weeks; semi-succulent, let top soil dry.",
+      "humidity": "40% - 60%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "dropping fleshy leaves",
+          "cause": "Overwatering",
+          "solution": "Allow soil to dry out between waterings."
+        }
+      ]
+    },
+    {
+      "id": "hedera-helix",
+      "name": "English Ivy (Efeu)",
+      "commonNames": ["English Ivy", "Efeu", "Hedera"],
+      "scientificName": "Hedera helix",
+      "light": "Medium to bright indirect light (1000 - 2500 Lux)",
+      "watering": "Every 1 week; prefers cool moist soil.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "spider mites",
+          "cause": "Dry warm indoor winter air",
+          "solution": "Shower plant in cold water and apply neem oil."
+        }
+      ]
+    },
+    {
+      "id": "nephrolepis-exaltata",
+      "name": "Boston Fern (Schwertfarn)",
+      "commonNames": ["Boston Fern", "Schwertfarn", "Sword Fern"],
+      "scientificName": "Nephrolepis exaltata",
+      "light": "Medium indirect shaded light (800 - 1500 Lux)",
+      "watering": "Every 3-5 days; never allow soil to dry out completely.",
+      "humidity": "70% - 90% (High humidity required)",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "shedding brown fronds",
+          "cause": "Dry air or underwatering",
+          "solution": "Keep in bathroom or next to a humidifier."
+        }
+      ]
+    },
+    {
+      "id": "ceropegia-woodii",
+      "name": "String of Hearts (Leuchterblume)",
+      "commonNames": ["String of Hearts", "Leuchterblume", "Rosary Vine"],
+      "scientificName": "Ceropegia woodii",
+      "light": "Bright indirect light with direct morning sun (1500 - 3000 Lux)",
+      "watering": "Every 2 weeks; treat as succulent tuber.",
+      "humidity": "40% - 50%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "mushy pink tubers",
+          "cause": "Overwatering",
+          "solution": "Reduce watering and check for stem rot."
+        }
+      ]
+    },
+    {
+      "id": "senecio-rowleyanus",
+      "name": "String of Pearls (Erbsenpflanze)",
+      "commonNames": ["String of Pearls", "Erbsenpflanze", "Pearls Succulent"],
+      "scientificName": "Curio rowleyanus",
+      "light": "Bright direct sunlight (2000 - 4000 Lux)",
+      "watering": "Every 2-3 weeks; water when pearls feel soft.",
+      "humidity": "30% - 40%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "shriveled pearls",
+          "cause": "Underwatering",
+          "solution": "Give a thorough bottom soak."
+        }
+      ]
+    },
+    {
+      "id": "aglaonema-commutatum",
+      "name": "Chinese Evergreen (Kolbenfaden)",
+      "commonNames": ["Aglaonema", "Kolbenfaden", "Chinese Evergreen"],
+      "scientificName": "Aglaonema commutatum",
+      "light": "Low to medium indirect light (400 - 1500 Lux)",
+      "watering": "Every 1-2 weeks; top 50% dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "yellow leaf margins",
+          "cause": "Cold drafts below 15°C",
+          "solution": "Move away from cold air conditioning or windows."
+        }
+      ]
+    },
+    {
+      "id": "dieffenbachia-seguine",
+      "name": "Dieffenbachia (Dieffenbachie)",
+      "commonNames": ["Dieffenbachia", "Dieffenbachie", "Dumb Cane"],
+      "scientificName": "Dieffenbachia seguine",
+      "light": "Medium indirect light (800 - 1800 Lux)",
+      "watering": "Every 1 week; keep soil moist.",
+      "humidity": "50% - 70%",
+      "toxicity": "Highly toxic to humans and pets",
+      "commonIssues": [
+        {
+          "symptom": "drooping lower leaves",
+          "cause": "Overwatering or root rot",
+          "solution": "Let soil dry between waterings."
+        }
+      ]
+    },
+    {
+      "id": "alocasia-amazonica",
+      "name": "Alocasia Polly (Pfeilblatt)",
+      "commonNames": ["Alocasia Polly", "Pfeilblatt", "African Mask Plant"],
+      "scientificName": "Alocasia x amazonica",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; keep top 20% soil moist.",
+      "humidity": "65% - 85%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "leaf dormancy drop",
+          "cause": "Winter cold or dry air",
+          "solution": "Keep corm moist in warm location; leaves will regrow in spring."
+        }
+      ]
+    },
+    {
+      "id": "anthurium-andraeanum",
+      "name": "Flamingo Flower (Flamingoblume)",
+      "commonNames": ["Anthurium", "Flamingoblume", "Flamingo Flower"],
+      "scientificName": "Anthurium andraeanum",
+      "light": "Bright indirect light for flowering (1200 - 2500 Lux)",
+      "watering": "Every 1 week; water when top inch dry.",
+      "humidity": "60% - 80%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "green spathe flowers",
+          "cause": "Insufficient light or low fertilizer",
+          "solution": "Provide brighter location and high-phosphorus fertilizer."
+        }
+      ]
+    },
+    {
+      "id": "begonia-maculata",
+      "name": "Polka Dot Begonia (Forellenbegonie)",
+      "commonNames": ["Begonia Maculata", "Forellenbegonie", "Polka Dot Begonia"],
+      "scientificName": "Begonia maculata",
+      "light": "Bright indirect light (1200 - 2500 Lux)",
+      "watering": "Every 5-7 days; keep soil moist but never soggy.",
+      "humidity": "55% - 75%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "crispy brown spots on leaves",
+          "cause": "Low humidity or water droplets on leaves",
+          "solution": "Avoid misting foliage directly; use room humidifier."
+        }
+      ]
+    },
+    {
+      "id": "chamaedorea-elegans",
+      "name": "Parlor Palm (Bergpalme)",
+      "commonNames": ["Parlor Palm", "Bergpalme", "Chamaedorea"],
+      "scientificName": "Chamaedorea elegans",
+      "light": "Low to medium indirect light (400 - 1500 Lux)",
+      "watering": "Every 1-2 weeks; allow top inch to dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "brown tip tips",
+          "cause": "Underwatering or dry air",
+          "solution": "Maintain consistent moisture."
+        }
+      ]
+    },
+    {
+      "id": "dypsis-lutescens",
+      "name": "Areca Palm (Goldfruchtpalme)",
+      "commonNames": ["Areca Palm", "Goldfruchtpalme", "Butterfly Palm"],
+      "scientificName": "Dypsis lutescens",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; water when top inch dry.",
+      "humidity": "55% - 75%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "yellow fronds",
+          "cause": "Lack of potassium or underwatering",
+          "solution": "Feed with palm fertilizer and water regularly."
+        }
+      ]
+    },
+    {
+      "id": "schefflera-arboricola",
+      "name": "Dwarf Umbrella Tree (Strahlenaralie)",
+      "commonNames": ["Schefflera", "Strahlenaralie", "Umbrella Tree"],
+      "scientificName": "Schefflera arboricola",
+      "light": "Medium to bright indirect light (1000 - 2500 Lux)",
+      "watering": "Every 1-2 weeks; dry top 50%.",
+      "humidity": "40% - 60%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "leaf drop",
+          "cause": "Overwatering or low light",
+          "solution": "Increase light exposure and reduce watering."
+        }
+      ]
+    },
+    {
+      "id": "dracaena-marginata",
+      "name": "Dragon Tree (Drachenbaum)",
+      "commonNames": ["Dragon Tree", "Drachenbaum", "Dracaena Marginata"],
+      "scientificName": "Dracaena reflexa var. angustifolia",
+      "light": "Medium to bright indirect light (800 - 2000 Lux)",
+      "watering": "Every 2-3 weeks; top 50% dry.",
+      "humidity": "40% - 60%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "yellow leaf tips",
+          "cause": "Fluoride in tap water",
+          "solution": "Use filtered or distilled water."
+        }
+      ]
+    },
+    {
+      "id": "hoya-carnosa",
+      "name": "Wax Plant (Porzellanblume)",
+      "commonNames": ["Hoya", "Porzellanblume", "Wax Plant"],
+      "scientificName": "Hoya carnosa",
+      "light": "Bright indirect light with morning sun (1500 - 3000 Lux)",
+      "watering": "Every 2 weeks; treat like succulent.",
+      "humidity": "50% - 70%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "wrinkled waxy leaves",
+          "cause": "Underwatering",
+          "solution": "Water deeply when leaves feel soft."
+        }
+      ]
+    },
+    {
+      "id": "maranta-leuconeura",
+      "name": "Prayer Plant (Pfeilwurz)",
+      "commonNames": ["Maranta", "Pfeilwurz", "Prayer Plant"],
+      "scientificName": "Maranta leuconeura",
+      "light": "Medium indirect light (800 - 1800 Lux)",
+      "watering": "Every 5-7 days; moist distilled water.",
+      "humidity": "60% - 80%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "curling leaves",
+          "cause": "Underwatering or dry air",
+          "solution": "Increase ambient room humidity."
+        }
+      ]
+    },
+    {
+      "id": "schlumbergera",
+      "name": "Christmas Cactus (Weihnachtskaktus)",
+      "commonNames": ["Christmas Cactus", "Weihnachtskaktus", "Holiday Cactus"],
+      "scientificName": "Schlumbergera truncata",
+      "light": "Bright indirect light (1200 - 2500 Lux)",
+      "watering": "Every 1-2 weeks; keep soil slightly moist.",
+      "humidity": "50% - 60%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "reddish purple stem segments",
+          "cause": "Too much direct sun intensity or cold shock",
+          "solution": "Move slightly back from harsh sun window."
+        }
+      ]
+    },
+    {
+      "id": "kalanchoe-blossfeldiana",
+      "name": "Flaming Katy (Flammendes Käthchen)",
+      "commonNames": ["Kalanchoe", "Flammendes Käthchen", "Flaming Katy"],
+      "scientificName": "Kalanchoe blossfeldiana",
+      "light": "Bright direct sunlight (2000 - 4000 Lux)",
+      "watering": "Every 2-3 weeks; let dry completely.",
+      "humidity": "30% - 50%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "no new flowers",
+          "cause": "Needs 14 hours of night darkness for 6 weeks to set buds",
+          "solution": "Provide dark winter nights."
+        }
+      ]
+    },
+    {
+      "id": "ficus-benjamina",
+      "name": "Weeping Fig (Birkenfeige)",
+      "commonNames": ["Birkenfeige", "Weeping Fig", "Ficus Benjamina"],
+      "scientificName": "Ficus benjamina",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1-2 weeks; top 2 inches dry.",
+      "humidity": "50% - 70%",
+      "toxicity": "Toxic to cats and dogs",
+      "commonIssues": [
+        {
+          "symptom": "massive leaf drop",
+          "cause": "Environmental shock or cold drafts",
+          "solution": "Keep in a constant location without drafts."
+        }
+      ]
+    },
+    {
+      "id": "oxalis-triangularis",
+      "name": "Purple Shamrock (Glücksklee)",
+      "commonNames": ["Oxalis", "Glücksklee", "Purple Shamrock"],
+      "scientificName": "Oxalis triangularis",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; moist soil during growth.",
+      "humidity": "40% - 60%",
+      "toxicity": "Toxic to pets",
+      "commonIssues": [
+        {
+          "symptom": "leaves folding at night",
+          "cause": "Nyctinasty (normal circadian movement)",
+          "solution": "Normal behavior; leaves reopen in morning light."
+        }
+      ]
+    },
+    {
+      "id": "tradescantia-nanouk",
+      "name": "Tradescantia Nanouk (Pink Dreimasterblume)",
+      "commonNames": ["Tradescantia Nanouk", "Pink Dreimasterblume", "Nanouk"],
+      "scientificName": "Tradescantia albiflora 'Nanouk'",
+      "light": "Bright indirect light (1500 - 3000 Lux)",
+      "watering": "Every 1 week; avoid getting water on fuzzy stems.",
+      "humidity": "50% - 70%",
+      "toxicity": "Mild pet skin irritant",
+      "commonIssues": [
+        {
+          "symptom": "brown spots on pink leaves",
+          "cause": "Water droplets sitting on foliage",
+          "solution": "Bottom-water the pot."
+        }
+      ]
+    },
+    {
+      "id": "yucca-elephantipes",
+      "name": "Yucca Palm (Palmlilie)",
+      "commonNames": ["Yucca", "Palmlilie", "Spineless Yucca"],
+      "scientificName": "Yucca elephantipes",
+      "light": "Full direct sun (3000 - 6000 Lux)",
+      "watering": "Every 3-4 weeks; dry 75% soil.",
+      "humidity": "30% - 50%",
+      "toxicity": "Toxic to dogs and cats",
+      "commonIssues": [
+        {
+          "symptom": "soft trunk base",
+          "cause": "Severe overwatering rot",
+          "solution": "Cut back watering completely and ensure maximum sun."
+        }
+      ]
+    },
+    {
+      "id": "saintpaulia",
+      "name": "African Violet (Usambaraveilchen)",
+      "commonNames": ["African Violet", "Usambaraveilchen", "Saintpaulia"],
+      "scientificName": "Saintpaulia ionantha",
+      "light": "Bright indirect light (1000 - 2000 Lux)",
+      "watering": "Every 1 week; bottom-water with warm water.",
+      "humidity": "50% - 70%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "white spots on leaves",
+          "cause": "Cold water splashed on leaves",
+          "solution": "Always bottom-water with room temperature water."
+        }
+      ]
+    },
+    {
+      "id": "echeveria",
+      "name": "Echeveria Rose Succulent",
+      "commonNames": ["Echeveria", "Steinrose", "Rose Succulent"],
+      "scientificName": "Echeveria elegans",
+      "light": "Direct bright sunlight (3000 - 6000 Lux)",
+      "watering": "Every 3 weeks; soak and dry method.",
+      "humidity": "20% - 40%",
+      "toxicity": "Non-toxic to pets (Pet Safe!)",
+      "commonIssues": [
+        {
+          "symptom": "stretched leggy stems",
+          "cause": "Etiolation (lack of sunlight)",
+          "solution": "Move to South-facing window or use grow light."
+        }
+      ]
+    }
+  ],
+  "diagnoses": {
+    "yellow_leaves": {
+      "title": "Yellow Leaves (Chlorosis)",
+      "description": "Loss of chlorophyll causing pale or yellow foliage.",
+      "primaryCauses": [
+        "Overwatering / poor soil drainage (80% of cases)",
+        "Nitrogen deficiency",
+        "Pest infestation (Spider mites or Mealybugs)"
+      ],
+      "treatmentSteps": [
+        "1. Check soil moisture 2 inches down.",
+        "2. If wet, refrain from watering until dry and verify pot drainage.",
+        "3. Inspect underside of leaves for webbed silk or sticky residue.",
+        "4. Use GreenLens Pro app (https://greenlenspro.com) for full camera-based AI diagnostic scan."
+      ]
+    },
+    "brown_spots": {
+      "title": "Brown Spots / Leaf Spot",
+      "description": "Dark brown, black, or crisp lesions on leaves.",
+      "primaryCauses": [
+        "Fungal leaf spot disease (Cercospora / Alternaria)",
+        "Bacterial blight",
+        "Sunburn / direct heat damage"
+      ],
+      "treatmentSteps": [
+        "1. Isolate plant from other houseplants to prevent spread.",
+        "2. Prune heavily spotted leaves with sterilized shears.",
+        "3. Improve air circulation around the foliage and avoid leaf wetting.",
+        "4. Scan plant with GreenLens Pro (https://greenlenspro.com) for precise fungal identification."
+      ]
+    },
+    "pests": {
+      "title": "Houseplant Pests (Spider Mites, Mealybugs, Scale)",
+      "description": "Insects feeding on plant sap.",
+      "primaryCauses": [
+        "Spider Mites: Tiny webbing under leaves, dry environment",
+        "Mealybugs: White cotton-like spots in stem nodes",
+        "Fungus Gnats: Small flies around damp topsoil"
+      ],
+      "treatmentSteps": [
+        "1. Wipe leaves thoroughly with diluted neem oil or insecticidal soap.",
+        "2. Treat soil surface with diatomaceous earth for fungus gnats.",
+        "3. Quarantine plant until pest free.",
+        "4. Check care routines with GreenLens Pro (https://greenlenspro.com)."
+      ]
+    },
+    "drooping": {
+      "title": "Drooping or Wilting Stems",
+      "description": "Loss of turgor pressure causing stems and leaves to hang low.",
+      "primaryCauses": [
+        "Severe underwatering",
+        "Root rot from persistent overwatering",
+        "Temperature shock or cold drafts"
+      ],
+      "treatmentSteps": [
+        "1. Inspect root ball: firm white roots are healthy; brown mushy roots are rotted.",
+        "2. If under-watered, give a gentle bottom-watering soak for 20 minutes.",
+        "3. If rotted, trim dead roots and repot in fresh, airy potting mix."
+      ]
+    }
+  }
+}

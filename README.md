@@ -1,112 +1,94 @@
-# 🌿 GreenLens CLI & Plant Identification SDK
+# GreenLens Pro CLI
 
-[![NPM Version](https://img.shields.io/npm/v/greenlens-cli.svg?style=flat-square&color=2e7d32)](https://www.npmjs.com/package/greenlens-cli)
-[![App Store](https://img.shields.io/badge/AppStore-GreenLens%20Pflanzen%20Erkennen-black?style=flat-square&logo=apple)](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-greenlenspro.com-00c853?style=flat-square)](https://greenlenspro.com)
+Fast, offline houseplant guidance for your terminal. Look up care requirements, diagnose common symptoms, match plant names, and assess room light in seconds.
 
-> Official Open Source CLI & JavaScript SDK powered by **[GreenLens Pro](https://greenlenspro.com)** — the leading AI plant identification, plant disease diagnosis, and indoor houseplant care tracking app on the [App Store](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546).
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![GreenLens Pro](https://img.shields.io/badge/GreenLens%20Pro-Website-2e7d32?style=flat-square)](https://greenlenspro.com)
+[![App Store](https://img.shields.io/badge/App%20Store-Download-black?style=flat-square&logo=apple)](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
 
----
+## What it does
 
-## 📲 Download the App
+- Looks up watering, light, humidity, and pet-toxicity guidance for 42 common houseplants.
+- Diagnoses four frequent problems: yellow leaves, brown spots, pests, and drooping growth.
+- Matches common and scientific plant names.
+- Interprets a room-light reading in lux and suggests suitable plant types.
 
-[![Download GreenLens on the App Store](https://img.shields.io/badge/Download_on_App_Store-iOS_App-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
+The CLI runs entirely from its included catalog. For camera-based identification and in-app tracking, visit [GreenLens Pro](https://greenlenspro.com).
 
-- **App Store Link**: [GreenLens: Pflanzen Erkennen on iOS App Store](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
-- **Official Website**: [https://greenlenspro.com](https://greenlenspro.com)
+## Install
 
----
-
-## 🚀 Features
-
-- **🩺 Plant Disease & Symptom Diagnosis**: Instantly diagnose sick houseplants (yellow leaves, brown spots, drooping stems, spider mites, mealybugs, root rot).
-- **🔍 Plant Identification**: Identify 50+ built-in indoor plant species by botanical or common name (Monstera, ZZ Pflanze, Glücksfeder, Bogenhanf, Efeutute).
-- **💧 Custom Houseplant Care Guides**: Retrieve tailored watering intervals, light levels, humidity needs, and pet toxicity alerts (dogs & cats).
-- **☀️ Light Meter Calculator**: Calculate required Lux / Foot-Candle exposure for Monstera, Fiddle Leaf Fig, Pothos, Snake Plant, and Peace Lily.
-- **📱 Mobile App Sync**: Available directly on the **[App Store](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)**.
-
----
-
-## 📦 Installation & Quick Start
-
-Run instantly with `npx` without installing globally:
+Run a command without installing anything:
 
 ```bash
-npx greenlens-cli --help
+npx --package=greenlenspro-cli greenlens --help
 ```
 
-Or install globally via `npm`:
+Or install it globally:
 
 ```bash
-npm install -g greenlens-cli
+npm install --global greenlenspro-cli
 ```
 
----
+## Quick start
 
-## 🛠️ CLI Usage & Examples
-
-### 1. Plant Care Lookup
-Get instant watering, light, and pet safety info for any houseplant:
 ```bash
+# Care requirements for a plant
 greenlens care "Monstera"
-greenlens care "Glücksfeder"
-greenlens care "Bogenhanf"
-```
 
-### 2. AI Symptom & Disease Diagnosis
-Diagnose yellow leaves, brown spots, pests, or wilting stems:
-```bash
+# Common causes and next steps for a symptom
 greenlens diagnose "yellow leaves"
-greenlens diagnose "brown spots"
-```
 
-### 3. Plant Identification
-Identify plants by species name or local image file:
-```bash
-greenlens identify "Fiddle Leaf Fig"
-greenlens identify ./houseplant.jpg
-```
+# Find a plant by common or scientific name
+greenlens identify "Zamioculcas zamiifolia"
 
-### 4. Light Meter Assistant
-Check if your room lighting matches your plant's needs:
-```bash
+# Interpret a measured light level
 greenlens light-meter 1500
 ```
 
----
+## Commands
 
-## 💻 JavaScript / Node.js SDK Usage
+| Command | What you get | Example |
+| --- | --- | --- |
+| `care <plant>` | Light, watering, humidity, and toxicity guidance | `greenlens care "Pothos"` |
+| `diagnose <symptom>` | Likely causes and treatment steps | `greenlens diagnose "brown spots"` |
+| `identify <name>` | Matching catalog entries and basic care details | `greenlens identify "Fiddle Leaf Fig"` |
+| `light-meter <lux>` | Light category and suitable plant suggestions | `greenlens light-meter 1500` |
 
-You can also use `greenlens-cli` as a Node.js library in your developer projects:
+Aliases are available for faster use: `diag`, `scan`, `id`, `light`, and `lux`.
 
-```javascript
-const greenlens = require('greenlens-cli');
+> Image paths are accepted by `identify`, but the current release returns a demonstration result rather than analysing image pixels. Use the GreenLens Pro app for camera-based identification.
 
-// Search plant care guide
-async function run() {
-  const care = await greenlens.care('Monstera');
-  console.log(care);
+## Use as a Node.js module
 
-  // Diagnose plant symptoms
-  const diagnosis = await greenlens.diagnose('yellow leaves');
-  console.log(diagnosis);
-}
+```js
+const greenlens = require('greenlenspro-cli');
 
-run();
+await greenlens.care('Monstera');
+await greenlens.diagnose('yellow leaves');
+await greenlens.lightMeter(1500);
 ```
 
----
+The command functions write formatted guidance to standard output. The exported `plantCatalog` is also available when you need the bundled data directly.
 
-## 🔗 Official Links
+## GitHub Action
 
-- 🍏 **App Store**: [https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
-- 🌐 **Official Website**: [https://greenlenspro.com](https://greenlenspro.com)
+Use the action in a workflow to print care guidance, diagnosis steps, identification matches, or a light assessment to the job log:
 
----
+```yaml
+- name: Check a Monstera care guide
+  uses: knuthtimo-lab/greenlenspro-cli@v1
+  with:
+    command: care
+    query: Monstera
+```
 
-## 📄 License
+Available `command` values are `care`, `diagnose`, `identify`, and `light-meter`. The result is written to the workflow log.
 
-Distributed under the MIT License. See [LICENSE](https://greenlenspro.com) for more information.
+## Links
 
-Copyright (c) 2026 **[GreenLens Pro](https://greenlenspro.com)**
+- [GreenLens Pro website](https://greenlenspro.com)
+- [Download the iOS app](https://apps.apple.com/de/app/greenlens-pflanzen-erkennen/id6759843546)
+
+## License
+
+MIT. See [LICENSE](LICENSE).

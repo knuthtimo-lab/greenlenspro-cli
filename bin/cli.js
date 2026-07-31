@@ -7,8 +7,10 @@ const identifyCommand = require('../src/commands/identify');
 const lightMeterCommand = require('../src/commands/lightmeter');
 
 const args = process.argv.slice(2);
-const command = args[0];
-const param = args.slice(1).join(' ');
+// GitHub Actions exposes action inputs as INPUT_<NAME> environment variables.
+// Command-line arguments take precedence so local CLI usage remains unchanged.
+const command = args[0] || process.env.INPUT_COMMAND;
+const param = args.slice(1).join(' ') || process.env.INPUT_QUERY;
 
 async function main() {
   banner();
